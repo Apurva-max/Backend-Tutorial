@@ -1,0 +1,19 @@
+{
+  "name": "backend---1",
+  "version": "1.0.0",
+  "description": "a basic app to delploy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "web"
+  ],
+  "author": "apurva ojha",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
